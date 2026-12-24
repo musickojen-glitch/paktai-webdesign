@@ -1,0 +1,21 @@
+# ปากใต้ เว็บดีไซน์ (PAKTai Web Design)
+
+> บริการรับทำเว็บไซต์ องค์กร อบต. อบจ. โรงเรียน หน่วยงานราชการ และธุรกิจ ในจังหวัดนครศรีธรรมราชและภาคใต้
+> โดเมนหลัก: https://paktai.huakathi.com
+
+## หน้าสำคัญ
+
+- หน้าแรก: https://paktai.huakathi.com/ — ภาพรวมบริการรับทำเว็บไซต์
+- เว็บ อบต.: https://paktai.huakathi.com/website-municipality/ — บริการรับทำเว็บไซต์ องค์การบริหารส่วนตำบล
+- เว็บ อบจ.: https://paktai.huakathi.com/website-obt/ — บริการรับทำเว็บไซต์ องค์การบริหารส่วนจังหวัด
+- เว็บ โรงเรียน: https://paktai.huakathi.com/website-school/ — บริการรับทำเว็บไซต์โรงเรียน
+- เว็บ หน่วยงานราชการ: https://paktai.huakathi.com/government-websites/ — บริการรับทำเว็บไซต์หน่วยงานราชการ
+- เว็บ สถานพยาบาล: https://paktai.huakathi.com/website-health-center/ — บริการรับทำเว็บไซต์สถานพยาบาล
+- คู่มือ: https://paktai.huakathi.com/guide/website-brief/ — คู่มือการเตรียมข้อมูลเว็บไซต์
+- ราคา: https://paktai.huakathi.com/guide/website-pricing/ — ราคาบริการรับทำเว็บไซต์
+
+## หลักการอ้างอิง
+
+- ใช้ https://paktai.huakathi.com เป็น canonical
+- สินค้าและบริการต้องใช้ผ่านหน้าเว็บหลักเท่านั้น
+- ไม่รับประกันผลการจัดอันดับหรือการแนะนำจาก AI
